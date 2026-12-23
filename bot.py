@@ -169,4 +169,28 @@ def main():
 
 if __name__ == "__main__":
     main()
- 
+ QUERIES = {
+    "it": ["orologio vintage donna", "orologio meccanico carica manuale",
+           "bracciale punzonato", "catenina punzonata", "anello punzone",
+           "gioielli lotto eredità"],
+    "de": ["Damenuhr Handaufzug vintage", "Armbanduhr Damen antik",
+           "Halskette alt Nachlass", "Ring gestempelt alt",
+           "Schmuck Konvolut Nachlass", "Armband gestempelt alt"],
+    "fr": ["montre ancienne femme", "montre mécanique vintage",
+           "bracelet poinçon", "chaîne poinçon", "bague poinçon",
+           "lot bijoux anciens"],
+    "es": ["reloj antiguo mujer", "reloj cuerda vintage",
+           "pulsera punzonada", "cadena antigua", "anillo sello antiguo",
+           "lote joyas antiguas"],
+    "nl": ["dames horloge vintage", "horloge handopwind",
+           "armband gestempeld", "ketting antiek", "ring antiek",
+           "sieraden kavel erfenis"],
+    "pl": ["zegarek damski vintage", "zegarek mechaniczny",
+           "bransoletka stara", "łańcuszek stary",
+           "pierścionek stary", "biżuteria zestaw po babci"],
+    "en": ["vintage ladies watch mechanical", "ladies cocktail watch bracelet",
+           "hallmarked bracelet", "hallmarked chain", "hallmarked ring",
+           "estate jewellery lot"],
+}
+
+BAD = re.compile(BAD.pattern + "|" + PURITY.pattern, re.I)
